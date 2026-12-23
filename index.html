@@ -13,7 +13,7 @@ main{width:min(440px,100%);text-align:center}svg{width:76px;height:76px}h1{font-
 <details id="help" hidden open><summary>هیچ‌کدام باز نشد؟</summary><p>اتصال خودکار دوباره امتحان می‌شود. در صورت امکان DNS امن را روشن کنید.</p><p>اندروید: تنظیمات ← DNS خصوصی ← <code>one.one.one.one</code></p><p>کروم: تنظیمات ← امنیت ← استفاده از DNS امن ← Cloudflare</p><p><a href="" id="again"><span style="all:unset">امتحان دوباره</span></a></p></details>
 </main><script>
 (function () {
-  var hosts = ['https://afterhours-connect.aapoya96.workers.dev', 'https://refrmr-kyrk-connect.hf.space', 'https://afterhours-hangout.pages.dev'];
+  var hosts = ['https://afterhours-connect.aapoya96.workers.dev', 'https://refrmr-kyrk-connect.hf.space', 'https://afterhours-hangout.pages.dev', 'https://kyrk-signal.vercel.app'];
   // Only a Kyrk place may follow (an invite, a guest room or a page inside Kyrk), never anything else from the link.
   var hash = /^#(\/[A-Za-z0-9_\-\/]{0,120}|room=[A-Za-z0-9_-]{24})$/.test(location.hash) ? location.hash : '';
   var list = document.getElementById('list'), gone = false, left = hosts.length, first = null;
